@@ -1,0 +1,17 @@
+What is TSM (Tivoli Storage Manager)?
+- Purpose, where it fits in backup infrastructure
+
+Key TSM Commands
+- move drm — what it does, when you use it
+- q drm — querying drm status
+- q vol / q libvol — volume and library queries
+
+VTL (Virtual Tape Library) Basics
+- What VTL is, how it differs from physical tape
+- Why organizations use it
+
+Backup Retention & Scheduling
+- Retention policies, how they're configured
+
+Common Failure Scenarios
+- What typically goes wrong, how it's diagnosed/fixed
